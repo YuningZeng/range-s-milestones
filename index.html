@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Range S · 结构项目历程</title>
+  <style>
+    :root{--ink:#17243a;--muted:#69778d;--line:#e4e9ef;--blue:#345be4;--blue-light:#edf1ff;--teal:#087f78;--teal-light:#e4f6f2;--amber:#a75d13;--amber-light:#fff2df;--paper:#f5f7fb;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;line-height:1.55}button{font:inherit}a{color:inherit}.wrap{max-width:1320px;margin:auto;padding:0 40px}
+    .hero{background:#14213a;color:white;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:570px;height:570px;right:-110px;top:-320px;border:1px solid #ffffff20;border-radius:50%;box-shadow:0 0 0 65px #ffffff08,0 0 0 130px #ffffff05;pointer-events:none}.top{padding:27px 0 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff20;position:relative;z-index:1}.brand{font-weight:750;letter-spacing:.14em;font-size:13px}.brand b{color:#8fafff}.top-note{font-size:12px;color:#c0cce0}.hero-main{padding:52px 0 48px;display:grid;grid-template-columns:1.5fr 1fr;gap:40px;position:relative;z-index:1}.eyebrow{font-size:12px;letter-spacing:.17em;font-weight:700;color:#9eb8ff}.hero h1{font-size:clamp(34px,4.7vw,60px);letter-spacing:-.04em;line-height:1.15;margin:15px 0}.hero p{margin:0;color:#c5d0e0;max-width:660px;font-size:15px}.hero-side{align-self:end;padding:20px 22px;border:1px solid #ffffff25;background:#ffffff0b;border-radius:15px}.hero-side .label{font-size:12px;color:#b5c5e1}.hero-side strong{display:block;font-size:19px;margin:6px 0}.hero-side span{font-size:13px;color:#cad5e5}
+    main{padding-bottom:64px}.assumption{display:flex;align-items:flex-start;gap:13px;margin:25px 0 32px;padding:17px 20px;background:#fff8e9;border:1px solid #f4dfb6;border-radius:12px;color:#77511e;font-size:13px}.assumption .mark{font-weight:800;font-size:17px;line-height:1.2}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:0 0 17px}.kicker{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.14em}.section-head h2{margin:5px 0 0;font-size:25px;letter-spacing:-.03em}.section-head p{margin:0;color:var(--muted);font-size:13px}.section{margin-top:42px}
+    .milestone-panel{background:white;border:1px solid var(--line);border-radius:16px;padding:25px 25px 20px;box-shadow:0 5px 25px #23314d08}.milestones{display:grid;grid-template-columns:repeat(8,minmax(78px,1fr));overflow-x:auto;padding-top:10px}.milestone{position:relative;min-width:78px;padding:0 10px 0 0}.milestone:before{content:"";position:absolute;top:6px;left:8px;right:0;height:2px;background:#dfe6f5}.milestone:last-child:before{display:none}.dot{display:block;position:relative;width:14px;height:14px;border:3px solid white;outline:2px solid #7890e5;border-radius:50%;background:var(--blue);margin-bottom:13px}.milestone strong{display:block;font-size:13px;white-space:nowrap}.milestone small{font-size:12px;color:var(--muted);white-space:nowrap}.legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:22px;font-size:12px;color:var(--muted)}.legend span{display:flex;align-items:center;gap:7px}.swatch{height:9px;width:9px;border-radius:50%;background:var(--blue)}.swatch.work{background:var(--teal)}.swatch.risk{background:#d78c2f}
+    .overview{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.overview article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:21px 22px}.overview .number{font-size:11px;color:#8d9ab0;letter-spacing:.1em;font-weight:800}.overview h3{margin:10px 0 6px;font-size:16px}.overview p{margin:0;color:var(--muted);font-size:13px}.overview strong{color:var(--ink)}
+    .filters{display:flex;flex-wrap:wrap;gap:8px}.filter{border:1px solid #dfe5ee;background:white;color:#536176;border-radius:99px;padding:8px 14px;cursor:pointer;font-size:12px;font-weight:700}.filter:hover{border-color:#9eafdc}.filter[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:white}.filter:focus-visible,a:focus-visible{outline:3px solid #8dacff;outline-offset:3px}
+    .timeline{position:relative;margin-top:20px}.timeline:before{content:"";position:absolute;left:102px;top:8px;bottom:15px;width:2px;background:#dce4ef}.event{display:grid;grid-template-columns:85px 1fr;gap:37px;position:relative;padding:0 0 13px}.event[hidden]{display:none}.date{text-align:right;font-size:13px;font-weight:800;color:#52637d;padding-top:18px;white-space:nowrap}.date small{display:block;font-size:11px;color:#98a3b2;font-weight:500}.event:before{content:"";position:absolute;left:96px;top:20px;width:10px;height:10px;border:2px solid var(--paper);border-radius:50%;background:var(--blue);z-index:1}.event.work:before{background:var(--teal)}.event.risk:before{background:#d78c2f}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:16px 19px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;box-shadow:0 3px 14px #25365706}.card h3{margin:0;font-size:15px;line-height:1.45}.card p{margin:5px 0 0;color:var(--muted);font-size:13px}.tag{align-self:start;padding:4px 9px;border-radius:6px;background:var(--blue-light);color:var(--blue);font-size:11px;font-weight:700;white-space:nowrap}.work .tag{background:var(--teal-light);color:var(--teal)}.risk .tag{background:var(--amber-light);color:var(--amber)}.risk .card{border-color:#f1dfbf}.month-label{margin:18px 0 12px 122px;color:#8794a8;font-size:11px;font-weight:800;letter-spacing:.13em}.month-label[hidden]{display:none}.empty{color:var(--muted);font-size:13px;margin-left:122px}
+    .closing{margin-top:42px;padding:24px 26px;background:#e8eefc;border-radius:15px;display:flex;justify-content:space-between;gap:25px;align-items:center}.closing h2{font-size:17px;margin:0 0 6px}.closing p{font-size:13px;color:#566984;margin:0;max-width:850px}.closing a{text-decoration:none;white-space:nowrap;font-size:13px;font-weight:750;color:var(--blue)}footer{padding:0 0 35px;color:#9aa5b5;font-size:11px}
+    @media(max-width:800px){.wrap{padding:0 22px}.hero-main{grid-template-columns:1fr;padding:38px 0}.hero-side{max-width:100%}.overview{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.milestones{grid-template-columns:repeat(8,110px)}.top-note{display:none}.closing{align-items:start;flex-direction:column}.timeline:before{left:73px}.event{grid-template-columns:58px 1fr;gap:30px}.event:before{left:67px}.month-label{margin-left:88px}.empty{margin-left:88px}}
+    @media(max-width:480px){.wrap{padding:0 16px}.hero h1{font-size:36px}.hero-main{gap:25px}.card{grid-template-columns:1fr;gap:9px}.tag{justify-self:start}.section-head h2{font-size:22px}.milestone-panel{padding:20px 17px}.date{font-size:12px}}
+    @media print{body{background:white}.hero{print-color-adjust:exact;-webkit-print-color-adjust:exact}.filters{display:none}.event[hidden],.month-label[hidden]{display:grid}.card,.milestone-panel{box-shadow:none}.event,.overview article,.milestone-panel{break-inside:avoid}.milestones{overflow:visible}.wrap{max-width:none}.closing{break-inside:avoid}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="top"><div class="brand">RANGE <b>S</b> <span style="font-weight:400;letter-spacing:0;color:#9cacc6"> / 结构项目计划</span></div><div class="top-note">PROJECT ROADMAP · 2026—2027</div></div>
+      <div class="hero-main">
+        <div><div class="eyebrow">STRUCTURE DEVELOPMENT ROADMAP</div><h1>从节点到落地，<br>看见每一步。</h1><p>将项目里程碑、结构工作和关键风险放在同一条时间线上，帮助团队提前对齐交付与决策。</p></div>
+        <div class="hero-side"><div class="label">计划观察窗口 · 年份为假设</div><strong>2026.12 — 2027.07</strong><span>聚焦 EVT 试制交期与 DVT1 搭载 ID 的倒排路径。</span></div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="assumption"><div class="mark">!</div><div><strong>阅读前提：</strong>年份按跨 2026–2027 年暂定；既有项目节点按提供的计划展示，并非实际完成状态。绿色为拟定工作，橙色为风险或待确认事项。假期、外包与老板时间均需核实，倒排不代表承诺。</div></div>
+    <section aria-labelledby="milestones-title">
+      <div class="section-head"><div><div class="kicker">01 / PROJECT MILESTONES</div><h2 id="milestones-title">项目里程碑</h2></div><p>由项目节点串起全程 · 向右滑动查看完整节点</p></div>
+      <div class="milestone-panel">
+        <div class="milestones" aria-label="项目里程碑时间线">
+          <div class="milestone"><i class="dot"></i><strong>Charter</strong><small>2026 / 12.19</small></div>
+          <div class="milestone"><i class="dot"></i><strong>TR1</strong><small>2026 / 12.26</small></div>
+          <div class="milestone"><i class="dot"></i><strong>TR2</strong><small>2027 / 01.05</small></div>
+          <div class="milestone"><i class="dot"></i><strong>TR3</strong><small>2027 / 01.12</small></div>
+          <div class="milestone"><i class="dot"></i><strong>TR4</strong><small>2027 / 03.10</small></div>
+          <div class="milestone"><i class="dot"></i><strong>TR4A</strong><small>2027 / 05.30</small></div>
+          <div class="milestone"><i class="dot"></i><strong>TR5</strong><small>2027 / 06.30</small></div>
+          <div class="milestone"><i class="dot"></i><strong>TR6</strong><small>2027 / 07.30</small></div>
+        </div>
+        <div class="legend"><span><i class="swatch"></i>既有项目节点 / 进程</span><span><i class="swatch work"></i>拟定结构工作</span><span><i class="swatch risk"></i>风险 / 待确认</span></div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="focus-title">
+      <div class="section-head"><div><div class="kicker">02 / CRITICAL PATH</div><h2 id="focus-title">关键路径，一眼看懂</h2></div><p>建议用于团队对齐，不替代实际排期确认</p></div>
+      <div class="overview">
+        <article><div class="number">01 / EVT</div><h3>先核实试制交期</h3><p>1/12 启动加工，按三周自然日约 <strong>2/2</strong> 完成，晚于 1/30 EVT 试制。</p></article>
+        <article><div class="number">02 / ID DECISION</div><h3>节前拿到老板反馈</h3><p>假设 1/5 发包、1/26 初版，建议 <strong>2/4 前</strong>完成老板评审并反馈，终版由老板决策。</p></article>
+        <article><div class="number">03 / DVT1</div><h3>优先搭载，保留备选</h3><p>倒排目标 3/15 DVT1 搭载 ID；若赶不上，<strong>DVT1 阶段补充样机</strong>。</p></article>
+      </div>
+    </section>
+    <section class="section" id="timeline" aria-labelledby="timeline-title">
+      <div class="section-head"><div><div class="kicker">03 / ROADMAP & EVENTS</div><h2 id="timeline-title">历程与对应事件</h2></div><div class="filters" role="group" aria-label="筛选时间线"><button class="filter" type="button" data-filter="all" aria-pressed="true">全部</button><button class="filter" type="button" data-filter="project" aria-pressed="false">项目节点</button><button class="filter" type="button" data-filter="work" aria-pressed="false">拟定工作</button><button class="filter" type="button" data-filter="risk" aria-pressed="false">风险待确认</button></div></div>
+      <div class="timeline" id="events">
+        <div class="month-label">2026 / DECEMBER</div>
+        <article class="event project"><div class="date">12.19<small>2026</small></div><div class="card"><div><h3>Charter · EVT1 BOM</h3><p>项目启动节点与 EVT1 BOM。</p></div><span class="tag">项目节点</span></div></article>
+        <article class="event work"><div class="date">TR1 前<small>截止 12.26 前</small></div><div class="card"><div><h3>完成重量与防水验证</h3><p>确认整机重量；验证 Pogo pin 防水密封与前端防护玻璃防水密封。</p></div><span class="tag">拟定工作</span></div></article>
+        <article class="event project"><div class="date">12.25<small>2026</small></div><div class="card"><div><h3>减重验证</h3><p>项目进程节点，与整机重量确认衔接。</p></div><span class="tag">项目进程</span></div></article>
+        <article class="event project"><div class="date">12.26<small>2026</small></div><div class="card"><div><h3>TR1</h3><p>整机重量与两项防水密封验证计划在此之前完成。</p></div><span class="tag">项目节点</span></div></article>
+        <div class="month-label">2027 / JANUARY</div>
+        <article class="event project"><div class="date">01.05<small>2027</small></div><div class="card"><div><h3>TR2</h3><p>TR2 后开展设计评审并同步 TR1 结论，发出外包 ID 设计。</p></div><span class="tag">项目节点</span></div></article>
+        <article class="event work"><div class="date">01.05 起<small>假设</small></div><div class="card"><div><h3>ID 外包倒排启动</h3><p>假设 1/5 发包，按三周自然日推算 1/26 获得初版；实际发包时间及交期需与外包方确认。</p></div><span class="tag">拟定工作</span></div></article>
+        <article class="event work"><div class="date">TR3 前<small>截止 01.12 前</small></div><div class="card"><div><h3>结构评审、图纸、采购前 DFM 与下单</h3><p>完成结构评审、图纸、采购前 DFM 并下单，为加工启动做好准备。</p></div><span class="tag">拟定工作</span></div></article>
+        <article class="event project"><div class="date">01.12<small>2027</small></div><div class="card"><div><h3>TR3</h3><p>对应结构加工启动；持续跟踪样机及 DFM。</p></div><span class="tag">项目节点</span></div></article>
+        <article class="event work"><div class="date">01.12 起<small>三周自然日</small></div><div class="card"><div><h3>启动加工，跟踪样机与 DFM</h3><p>按三周自然日估算约 2/2 到期，实际起算方式及供应商交付需确认。</p></div><span class="tag">拟定工作</span></div></article>
+        <article class="event work"><div class="date">01.26<small>假设</small></div><div class="card"><div><h3>ID 初版</h3><p>根据 1/5 发包、三周自然日推算；不是已确认的交付日期。</p></div><span class="tag">拟定工作</span></div></article>
+        <article class="event project"><div class="date">01.30<small>2027</small></div><div class="card"><div><h3>EVT 试制</h3><p>项目进程节点；需与结构加工交期核对。</p></div><span class="tag">项目进程</span></div></article>
+        <article class="event risk"><div class="date">01.30<small>待确认</small></div><div class="card"><div><h3>EVT 试制与加工周期冲突</h3><p>1/12 起三周自然日约到 2/2，比 1/30 晚约 3 天；需核实交期、试制日期及解决方案。</p></div><span class="tag">风险待确认</span></div></article>
+        <div class="month-label">2027 / FEBRUARY</div>
+        <article class="event work"><div class="date">02.04 前<small>建议</small></div><div class="card"><div><h3>老板评审 ID 初版并反馈</h3><p>建议节前完成评审与反馈；终版由老板决策，评审时间和反馈效率需确认。</p></div><span class="tag">拟定工作</span></div></article>
+        <article class="event risk"><div class="date">02.05–13<small>假期假设</small></div><div class="card"><div><h3>春节假期与资源可用性</h3><p>计划假设 2/5–2/13 放假，1/31 与 2/14 调休上班；实际节后安排、外包方和老板时间需核实。</p></div><span class="tag">风险待确认</span></div></article>
+        <article class="event project"><div class="date">02.15<small>2027</small></div><div class="card"><div><h3>DVT BOM</h3><p>项目进程节点，早于拟定的 ID 冻结日。</p></div><span class="tag">项目进程</span></div></article>
+        <article class="event risk"><div class="date">02.15<small>待确认</small></div><div class="card"><div><h3>DVT BOM 与 ID 冻结存在先后缺口</h3><p>2/15 BOM 早于 2/16 ID 冻结；需确认如何后补或更新 BOM。</p></div><span class="tag">风险待确认</span></div></article>
+        <article class="event work"><div class="date">02.16<small>倒排目标</small></div><div class="card"><div><h3>ID 冻结</h3><p>以老板决策和可用资源为前提，为 DVT1 搭载留出结构出图与加工时间。</p></div><span class="tag">拟定工作</span></div></article>
+        <article class="event work"><div class="date">02.17–19<small>倒排目标</small></div><div class="card"><div><h3>结构出图 · 3 个工作日</h3><p>以假设的节后工作安排与 ID 按时冻结为前提；实际工作日和人力需确认。</p></div><span class="tag">拟定工作</span></div></article>
+        <article class="event work"><div class="date">02.22 起<small>倒排目标</small></div><div class="card"><div><h3>机加工 · 21 个自然日</h3><p>拟定 2/22–3/14，按首尾包含计 21 个自然日；供应商产能及交付时间需确认。</p></div><span class="tag">拟定工作</span></div></article>
+        <div class="month-label">2027 / MARCH</div>
+        <article class="event project"><div class="date">03.10<small>2027</small></div><div class="card"><div><h3>TR4</h3><p>项目节点，位于拟定机加工周期内。</p></div><span class="tag">项目节点</span></div></article>
+        <article class="event risk"><div class="date">03.14<small>待确认</small></div><div class="card"><div><h3>加工结束紧贴试制，暂无运输缓冲</h3><p>拟定 3/14 结束、3/15 试制；运输、到料与异常处理没有预留缓冲，需核实可行性。</p></div><span class="tag">风险待确认</span></div></article>
+        <article class="event project"><div class="date">03.15<small>2027</small></div><div class="card"><div><h3>DVT1 试制</h3><p>ID 在 DVT 阶段搭载，优先 DVT1；若赶不上，则在 DVT1 阶段补充样机。</p></div><span class="tag">项目进程</span></div></article>
+        <div class="month-label">2027 / APRIL—JULY</div>
+        <article class="event project"><div class="date">04.20<small>2027</small></div><div class="card"><div><h3>DVT2</h3><p>项目进程节点。</p></div><span class="tag">项目进程</span></div></article>
+        <article class="event project"><div class="date">05.10<small>2027</small></div><div class="card"><div><h3>PVT BOM</h3><p>项目进程节点。</p></div><span class="tag">项目进程</span></div></article>
+        <article class="event project"><div class="date">05.15<small>预留</small></div><div class="card"><div><h3>DVT3 · 预留</h3><p>预留项目进程节点，是否执行及实际安排待确认。</p></div><span class="tag">项目进程</span></div></article>
+        <article class="event project"><div class="date">05.30<small>2027</small></div><div class="card"><div><h3>TR4A</h3><p>项目里程碑。</p></div><span class="tag">项目节点</span></div></article>
+        <article class="event project"><div class="date">06.10<small>2027</small></div><div class="card"><div><h3>PVT</h3><p>项目进程节点。</p></div><span class="tag">项目进程</span></div></article>
+        <article class="event project"><div class="date">06.30<small>2027</small></div><div class="card"><div><h3>TR5</h3><p>项目里程碑。</p></div><span class="tag">项目节点</span></div></article>
+        <article class="event project"><div class="date">07.30<small>2027</small></div><div class="card"><div><h3>TR6</h3><p>项目里程碑。</p></div><span class="tag">项目节点</span></div></article>
+      </div>
+      <p class="empty" id="empty" hidden>当前筛选下没有事件。</p>
+    </section>
+    <div class="closing"><div><h2>下一步：先确认关键依赖</h2><p>核实 EVT 交期、外包及老板评审时间、假期安排、BOM 后补方式与加工运输周期，再据此更新倒排计划。</p></div><a href="#timeline">返回时间线 ↑</a></div>
+  </main>
+  <footer class="wrap">RANGE S · 结构项目计划 / 日期为当前讨论假设，实际执行以项目确认版本为准。</footer>
+  <script>
+    (() => {
+      const buttons = document.querySelectorAll('.filter');
+      const events = document.querySelectorAll('.event');
+      const labels = document.querySelectorAll('.month-label');
+      const empty = document.getElementById('empty');
+      buttons.forEach(button => button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        let visible = 0;
+        events.forEach(event => {
+          event.hidden = filter !== 'all' && !event.classList.contains(filter);
+          if (!event.hidden) visible++;
+        });
+        labels.forEach(label => {
+          let next = label.nextElementSibling;
+          let hasVisibleEvent = false;
+          while (next && !next.classList.contains('month-label')) {
+            if (next.classList.contains('event') && !next.hidden) hasVisibleEvent = true;
+            next = next.nextElementSibling;
+          }
+          label.hidden = !hasVisibleEvent;
+        });
+        empty.hidden = visible !== 0;
+      }));
+    })();
+  </script>
+</body>
+</html>
