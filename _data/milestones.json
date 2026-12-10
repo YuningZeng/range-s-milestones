@@ -1,0 +1,309 @@
+{
+  "编辑说明": "修改文字或按现有格式增加事件；保留英文键名、双引号与逗号。groups 按顺序显示，milestone=true 的项目事件同时显示在顶部。详细步骤见 README.md。所有内容公开，请勿填写敏感信息。",
+  "overview": [
+    {
+      "number": "01 / EVT",
+      "title": "先核实试制交期",
+      "before": "1/12 启动加工，按三周自然日约 ",
+      "strong": "2/2",
+      "after": " 完成，晚于 1/30 EVT 试制。"
+    },
+    {
+      "number": "02 / ID DECISION",
+      "title": "节前拿到老板反馈",
+      "before": "假设 1/5 发包、1/26 初版，建议 ",
+      "strong": "2/4 前",
+      "after": "完成老板评审并反馈，终版由老板决策。"
+    },
+    {
+      "number": "03 / DVT1",
+      "title": "优先搭载，保留备选",
+      "before": "倒排目标 3/15 DVT1 搭载 ID；若赶不上，",
+      "strong": "DVT1 阶段补充样机",
+      "after": "。"
+    }
+  ],
+  "groups": [
+    {
+      "label": "2026 / DECEMBER",
+      "events": [
+        {
+          "type": "project",
+          "date": "12.19",
+          "note": "2026",
+          "title": "Charter · EVT1 BOM",
+          "description": "项目启动节点与 EVT1 BOM。",
+          "tag": "项目节点",
+          "milestone": true,
+          "milestoneName": "Charter",
+          "milestoneDate": "2026 / 12.19"
+        },
+        {
+          "type": "work",
+          "date": "TR1 前",
+          "note": "截止 12.26 前",
+          "title": "完成重量与防水验证",
+          "description": "确认整机重量；验证 Pogo pin 防水密封与前端防护玻璃防水密封。",
+          "tag": "拟定工作"
+        },
+        {
+          "type": "project",
+          "date": "12.25",
+          "note": "2026",
+          "title": "减重验证",
+          "description": "项目进程节点，与整机重量确认衔接。",
+          "tag": "项目进程"
+        },
+        {
+          "type": "project",
+          "date": "12.26",
+          "note": "2026",
+          "title": "TR1",
+          "description": "整机重量与两项防水密封验证计划在此之前完成。",
+          "tag": "项目节点",
+          "milestone": true,
+          "milestoneName": "TR1",
+          "milestoneDate": "2026 / 12.26"
+        }
+      ]
+    },
+    {
+      "label": "2027 / JANUARY",
+      "events": [
+        {
+          "type": "project",
+          "date": "01.05",
+          "note": "2027",
+          "title": "TR2",
+          "description": "TR2 后开展设计评审并同步 TR1 结论，发出外包 ID 设计。",
+          "tag": "项目节点",
+          "milestone": true,
+          "milestoneName": "TR2",
+          "milestoneDate": "2027 / 01.05"
+        },
+        {
+          "type": "work",
+          "date": "01.05 起",
+          "note": "假设",
+          "title": "ID 外包倒排启动",
+          "description": "假设 1/5 发包，按三周自然日推算 1/26 获得初版；实际发包时间及交期需与外包方确认。",
+          "tag": "拟定工作"
+        },
+        {
+          "type": "work",
+          "date": "TR3 前",
+          "note": "截止 01.12 前",
+          "title": "结构评审、图纸、采购前 DFM 与下单",
+          "description": "完成结构评审、图纸、采购前 DFM 并下单，为加工启动做好准备。",
+          "tag": "拟定工作"
+        },
+        {
+          "type": "project",
+          "date": "01.12",
+          "note": "2027",
+          "title": "TR3",
+          "description": "对应结构加工启动；持续跟踪样机及 DFM。",
+          "tag": "项目节点",
+          "milestone": true,
+          "milestoneName": "TR3",
+          "milestoneDate": "2027 / 01.12"
+        },
+        {
+          "type": "work",
+          "date": "01.12 起",
+          "note": "三周自然日",
+          "title": "启动加工，跟踪样机与 DFM",
+          "description": "按三周自然日估算约 2/2 到期，实际起算方式及供应商交付需确认。",
+          "tag": "拟定工作"
+        },
+        {
+          "type": "work",
+          "date": "01.26",
+          "note": "假设",
+          "title": "ID 初版",
+          "description": "根据 1/5 发包、三周自然日推算；不是已确认的交付日期。",
+          "tag": "拟定工作"
+        },
+        {
+          "type": "project",
+          "date": "01.30",
+          "note": "2027",
+          "title": "EVT 试制",
+          "description": "项目进程节点；需与结构加工交期核对。",
+          "tag": "项目进程"
+        },
+        {
+          "type": "risk",
+          "date": "01.30",
+          "note": "待确认",
+          "title": "EVT 试制与加工周期冲突",
+          "description": "1/12 起三周自然日约到 2/2，比 1/30 晚约 3 天；需核实交期、试制日期及解决方案。",
+          "tag": "风险待确认"
+        }
+      ]
+    },
+    {
+      "label": "2027 / FEBRUARY",
+      "events": [
+        {
+          "type": "work",
+          "date": "02.04 前",
+          "note": "建议",
+          "title": "老板评审 ID 初版并反馈",
+          "description": "建议节前完成评审与反馈；终版由老板决策，评审时间和反馈效率需确认。",
+          "tag": "拟定工作"
+        },
+        {
+          "type": "risk",
+          "date": "02.05–13",
+          "note": "假期假设",
+          "title": "春节假期与资源可用性",
+          "description": "计划假设 2/5–2/13 放假，1/31 与 2/14 调休上班；实际节后安排、外包方和老板时间需核实。",
+          "tag": "风险待确认"
+        },
+        {
+          "type": "project",
+          "date": "02.15",
+          "note": "2027",
+          "title": "DVT BOM",
+          "description": "项目进程节点，早于拟定的 ID 冻结日。",
+          "tag": "项目进程"
+        },
+        {
+          "type": "risk",
+          "date": "02.15",
+          "note": "待确认",
+          "title": "DVT BOM 与 ID 冻结存在先后缺口",
+          "description": "2/15 BOM 早于 2/16 ID 冻结；需确认如何后补或更新 BOM。",
+          "tag": "风险待确认"
+        },
+        {
+          "type": "work",
+          "date": "02.16",
+          "note": "倒排目标",
+          "title": "ID 冻结",
+          "description": "以老板决策和可用资源为前提，为 DVT1 搭载留出结构出图与加工时间。",
+          "tag": "拟定工作"
+        },
+        {
+          "type": "work",
+          "date": "02.17–19",
+          "note": "倒排目标",
+          "title": "结构出图 · 3 个工作日",
+          "description": "以假设的节后工作安排与 ID 按时冻结为前提；实际工作日和人力需确认。",
+          "tag": "拟定工作"
+        },
+        {
+          "type": "work",
+          "date": "02.22 起",
+          "note": "倒排目标",
+          "title": "机加工 · 21 个自然日",
+          "description": "拟定 2/22–3/14，按首尾包含计 21 个自然日；供应商产能及交付时间需确认。",
+          "tag": "拟定工作"
+        }
+      ]
+    },
+    {
+      "label": "2027 / MARCH",
+      "events": [
+        {
+          "type": "project",
+          "date": "03.10",
+          "note": "2027",
+          "title": "TR4",
+          "description": "项目节点，位于拟定机加工周期内。",
+          "tag": "项目节点",
+          "milestone": true,
+          "milestoneName": "TR4",
+          "milestoneDate": "2027 / 03.10"
+        },
+        {
+          "type": "risk",
+          "date": "03.14",
+          "note": "待确认",
+          "title": "加工结束紧贴试制，暂无运输缓冲",
+          "description": "拟定 3/14 结束、3/15 试制；运输、到料与异常处理没有预留缓冲，需核实可行性。",
+          "tag": "风险待确认"
+        },
+        {
+          "type": "project",
+          "date": "03.15",
+          "note": "2027",
+          "title": "DVT1 试制",
+          "description": "ID 在 DVT 阶段搭载，优先 DVT1；若赶不上，则在 DVT1 阶段补充样机。",
+          "tag": "项目进程"
+        }
+      ]
+    },
+    {
+      "label": "2027 / APRIL—JULY",
+      "events": [
+        {
+          "type": "project",
+          "date": "04.20",
+          "note": "2027",
+          "title": "DVT2",
+          "description": "项目进程节点。",
+          "tag": "项目进程"
+        },
+        {
+          "type": "project",
+          "date": "05.10",
+          "note": "2027",
+          "title": "PVT BOM",
+          "description": "项目进程节点。",
+          "tag": "项目进程"
+        },
+        {
+          "type": "project",
+          "date": "05.15",
+          "note": "预留",
+          "title": "DVT3 · 预留",
+          "description": "预留项目进程节点，是否执行及实际安排待确认。",
+          "tag": "项目进程"
+        },
+        {
+          "type": "project",
+          "date": "05.30",
+          "note": "2027",
+          "title": "TR4A",
+          "description": "项目里程碑。",
+          "tag": "项目节点",
+          "milestone": true,
+          "milestoneName": "TR4A",
+          "milestoneDate": "2027 / 05.30"
+        },
+        {
+          "type": "project",
+          "date": "06.10",
+          "note": "2027",
+          "title": "PVT",
+          "description": "项目进程节点。",
+          "tag": "项目进程"
+        },
+        {
+          "type": "project",
+          "date": "06.30",
+          "note": "2027",
+          "title": "TR5",
+          "description": "项目里程碑。",
+          "tag": "项目节点",
+          "milestone": true,
+          "milestoneName": "TR5",
+          "milestoneDate": "2027 / 06.30"
+        },
+        {
+          "type": "project",
+          "date": "07.30",
+          "note": "2027",
+          "title": "TR6",
+          "description": "项目里程碑。",
+          "tag": "项目节点",
+          "milestone": true,
+          "milestoneName": "TR6",
+          "milestoneDate": "2027 / 07.30"
+        }
+      ]
+    }
+  ]
+}
